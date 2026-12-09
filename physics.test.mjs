@@ -141,3 +141,11 @@ test('invalid inputs are rejected at physics entry points', () => {
   assert.throws(() => earthClocks(NaN), RangeError);
   assert.throws(() => earthClocks(400, 'yes'), TypeError);
 });
+
+test('turnaround is at the destination and Earth sees it one light-travel time later', () => {
+  const nearby = trip(4, .8);
+  assert.equal(nearby.signalArrivalYears, 9);
+  const route = trip(.25, .052);
+  assert.equal(tripAt(.25, .052, route.legYears).position, .25);
+  assert.equal(route.signalArrivalYears, route.legYears + .25);
+});

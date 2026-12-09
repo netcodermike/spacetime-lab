@@ -2,7 +2,7 @@
 
 Explore special and general relativity in three interactive experiments. [Play on SurfingCoder](https://surfingcoder.com/apps/spacetime-lab/).
 
-- **Twin trip.** Change a destination’s distance and cruise speed, then scrub or play the journey. Track the Earth and ship clocks along their worldlines, see the ship’s line of simultaneity, or plan a 100-year return while aging at most 10 years.
+- **Twin trip.** Change a destination’s distance and cruise speed, then scrub or play the journey. Track the Earth and ship clocks along their worldlines, see the ship’s line of simultaneity, trace when Earth receives light from the turnaround, or plan a 100-year return while aging at most 10 years.
 - **Event order.** Move two events and change reference frames. Watch how the Lorentz transformation changes their time separation while preserving their spacetime interval.
 - **Gravity clocks.** Compare an elevated clock with a nonrotating Earth surface clock. Try the GPS preset to see how gravitational time gain and orbital time loss combine.
 
