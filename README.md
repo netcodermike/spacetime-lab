@@ -17,3 +17,11 @@ Serve this directory with `python -m http.server 8000` and open `http://localhos
 - [OpenStax University Physics on Lorentz transformations and the twin paradox](https://openstax.org/books/university-physics-volume-3/pages/5-5-the-lorentz-transformation)
 - [MIT OpenCourseWare on spacetime causality](https://www.ocw.mit.edu/courses/8-20-introduction-to-special-relativity-january-iap-2021/resources/lecture-5-4/)
 - [NIST on GPS clock corrections](https://www.nist.gov/atomic-clocks/a-powerful-tool-for-science/putting-einstein-test)
+
+## Cruise comparison · years saved
+
+Compare Earth and ship durations at the same distance for 21 speeds. The highlighted bar shows how much less the traveler ages, using the idealized instantaneous-turnaround model.
+
+Run `node --test insight.test.mjs` for additional checks.
+
+![Example of the new controls](docs/study.webp)
